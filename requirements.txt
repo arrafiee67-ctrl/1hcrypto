@@ -1,0 +1,6 @@
+aiohttp
+python-telegram-bot==20.*
+pandas
+numpy
+ta
+requests

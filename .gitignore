@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+signals_log.csv
+reasons_log.csv
+.env
